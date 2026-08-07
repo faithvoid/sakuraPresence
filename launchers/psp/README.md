@@ -15,7 +15,8 @@ PRX module version. Requires a **PSP-2000/3000/GO/Street/Vita** running **ARK-5*
 - Logging to memory card
 - Running MOST games properly after sending presence data
 ## Not Working:
-- Some games currently crash before reaching the main menu. Current list of non-working games: **Kingdom Hearts Birth By Sleep (USA)**
+- Some games currently crash before reaching the main menu. Current list of non-working games
+- **Kingdom Hearts Birth By Sleep (USA)**, **Phantasy Star Portable (USA)**
 
 ## Roadmap:
 - [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence.ini" file
