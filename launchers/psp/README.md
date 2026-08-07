@@ -10,7 +10,7 @@ PRX module version. Requires a **PSP-2000/3000/GO/Street/Vita** running **ARK-5*
 - Some games currently crash before reaching the main menu. Current list of non-working games: **Kingdom Hearts Birth By Sleep (USA)**
 
 ## Roadmap:
-- [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence/config.txt" file
+- [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence.ini" file
 - [ ] Get .PRX plugin to stop crashing some games
 - [ ] Reduce memory footprint to fit into PSP-1000 models
 - [ ] Additional VSH menu plugin which automatically sets presence to "Dashboard (PSP)", with an optional toggle to clear current presence in the Settings menu.
