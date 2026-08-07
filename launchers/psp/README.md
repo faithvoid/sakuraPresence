@@ -1,5 +1,13 @@
-# sakuraPresencePRX (plugin version)
+# sakuraPresence plugin for PSP
 PRX module version. Requires a **PSP-2000/3000/GO/Street/Vita** running **ARK-5** with "Use Extra Memory" set to forced to force the plugin into the spare 32MB of RAM.
+
+# Installation
+- Download the latest "sakuraPresence" release for PSP from Releases
+- Copy "sakuraPresenceVSH" & "sakuraPresencePRX" folders as well as "sakuraPresence.ini" to "ms0:/seplugins"
+- Modify "sakuraPresence.ini" to point at the IP/port of the system running sakuraPresence, as well as your preferred dashboard presence option at the end ("clear" to clear your Rich Presence, or "dashboard" to show that you're at the PSP dashboard while idle).
+- On your PSP, go to Game -> Plugins Manager, then enable sakuraPresenceVSH as "VSH/XMB", and "sakuraPresencePRX" as "GAME" ("UMD/ISO" currently doesn't work for some unknown reason).
+- Ensure that the first network available on your PSP is the network your sakuraPresence system is running on, as the plugin automatically connects in the background instead of asking the user!
+- Restart your PSP, and voila! Upon starting your system or launching a game, depending on which plugins you've enabled,  you'll now see Discord Rich Presence for each game you launch!
 
 ## Working:
 - Initializing network state after game launch
