@@ -20,6 +20,7 @@ PRX module version. Requires a **PSP-2000/3000/GO/Street/Vita** running **ARK-5*
 
 ## Roadmap:
 - [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence.ini" file
+- [ ] Add WLAN switch detection so that the plugin immediately closes on launch if the WLAN switch is off.
 - [ ] Get .PRX plugin to stop crashing some games
 - [ ] Reduce memory footprint to fit into PSP-1000 models
 - [ ] Remove logging functionality to reduce memory footprint
