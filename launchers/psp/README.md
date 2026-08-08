@@ -10,18 +10,17 @@ PRX module version. Requires a **PSP-2000/3000/GO/Street/Vita** running **ARK-5*
 - Restart your PSP, and voila! Upon starting your system or launching a game, depending on which plugins you've enabled,  you'll now see Discord Rich Presence for each game you launch!
 
 ## Working:
-- Initializing network state after game launch
+- Initializing first set network after game launch
 - Sending presence data after network connect
-- Logging to memory card
+- Simple status indicator icon in the bottom-right corner when presence data is sent successfully (white Discord icon) or unsuccessfully (red Discord icon)
 - Running MOST games properly after sending presence data
 ## Not Working:
-- Some games currently crash before reaching the main menu. Current list of non-working games
-- **Kingdom Hearts Birth By Sleep (USA)**, **Phantasy Star Portable (USA)**, **Grand Theft Auto: Chinatownn Wars**
+- Some games currently crash before reaching the main menu. Current list of non-working games:
+- **Kingdom Hearts Birth By Sleep (USA)**, **Phantasy Star Portable (USA)**, **Grand Theft Auto: Chinatownn Wars**, **SSX On Tour**
 
 ## Roadmap:
-- [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence.ini" file
+- [ ] Move server IP and port to "ms0:/seplugins/sakuraPresence.ini" file (half-ready)
 - [ ] Add WLAN switch detection so that the plugin immediately closes on launch if the WLAN switch is off.
-- [ ] Get .PRX plugin to stop crashing some games
+- [ ] Get .PRX plugin to stop crashing some games somehow (probably tied with checklist item below this one)
 - [ ] Reduce memory footprint to fit into PSP-1000 models
-- [ ] Remove logging functionality to reduce memory footprint
-- [ ] Additional VSH menu plugin which automatically sets presence to "Dashboard (PSP)", with an optional toggle to clear current presence in the Settings menu.
+- [ ] Additional VSH menu plugin which automatically sets presence to "Dashboard (PSP)", with an optional toggle to clear current presence in the Settings menu(?)
