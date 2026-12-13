@@ -76,16 +76,26 @@ If you're developing a client using this server as a base, making a console-spec
 ## Microsoft
 ### Xbox
 ```{"xbox": true, "id": "4D530064"}```  Halo 2
+
 ```{"xbox": true, "id": "fff3faad"}```  Quake III Arena (homebrew, title ID)
+
 ```{"xbox": true, "md5": "9a7870fbb2597d28af2b7ef83f66a6f8"}```  Quake III Arena (homebrew, MD5, recommended as most homebrew doesn't have a valid title ID)
+
 #### Dashboards
 ```{"dashboard": true, "id": "XBOX_DASH"}``` MS Dashboard 
+
 ```{"dashboard": true, "id": "XODI"}``` Xodi 
+
 ```{"dashboard": true, "id": "XBMC4GAMERS"}``` XBMC4Gamers 
+
 ```{"dashboard": true, "id": "XBMC"}``` XBMC4Xbox
+
 ```{"dashboard": true, "id": "XBMCEMUSTATION"}``` XBMC-Emustation
+
 ```{"dashboard": true, "id": "AVALAUNCHX"}``` AvalaunchX
+
 ```{"dashboard": true, "id": "UNLEASHX"}``` UnleashX
+
 ### Xbox 360
 ```{"xbox360": true, "id": "4D5307E6"}``` Halo 3 
 
