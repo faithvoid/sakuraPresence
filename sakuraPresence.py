@@ -80,6 +80,7 @@ MUSIC_SMALL = "https://cdn.discordapp.com/app-assets/1379734520508579960/1379736
 
 # Dashboard Logos
 XBMC_LOGO = "https://cdn.discordapp.com/app-assets/1379734520508579960/1379735600613167104.png"
+XODI_LOGO = "https://cdn.discordapp.com/app-assets/1379734520508579960/1379735600613167104.png"
 THESEUS_LOGO = "https://cdn.discordapp.com/app-assets/1379734520508579960/1393133351099174943.png"
 UIX_LOGO = "https://cdn.discordapp.com/app-assets/1379734520508579960/1393133351099174943.png"
 CORTANAOS_LOGO = "https://cdn.discordapp.com/app-assets/1379734520508579960/1393481542910611476.png"
@@ -751,6 +752,7 @@ def build_presence(dataIn):
             "THESEUS": ("THESEUS", "Theseus", THESEUS_LOGO),
             "TEAMUIX": ("TEAMUIX", "UIX-Lite", UIX_LOGO),
             "XBMC4XBOX": ("XBOX MEDIA CENTER", "Xbox Media Center", XBMC_LOGO),
+            "XODI": ("XODI", "Xodi", XODI_LOGO),
             "XBMC4GAMERS": ("XBMC4GAMERS", "XBMC4Gamers", XBMC4GAMERS_LOGO),
             "XBMCEMUSTATION": ("XBMCEMUSTATION", "XBMC-Emustation", XBMCEMUSTATION_LOGO),
             "CORTANAOS": ("CORTANAOS", "cortanaOS", CORTANAOS_LOGO),
