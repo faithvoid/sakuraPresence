@@ -76,11 +76,16 @@ If you're developing a client using this server as a base, making a console-spec
 ## Microsoft
 ### Xbox
 ```{"xbox": true, "id": "4D530064"}```  Halo 2
-
 ```{"xbox": true, "id": "fff3faad"}```  Quake III Arena (homebrew, title ID)
-
 ```{"xbox": true, "md5": "9a7870fbb2597d28af2b7ef83f66a6f8"}```  Quake III Arena (homebrew, MD5, recommended as most homebrew doesn't have a valid title ID)
-
+#### Dashboards
+```{"dashboard": true, "id": "XBOX_DASH"}``` MS Dashboard 
+```{"dashboard": true, "id": "XODI"}``` Xodi 
+```{"dashboard": true, "id": "XBMC4GAMERS"}``` XBMC4Gamers 
+```{"dashboard": true, "id": "XBMC"}``` XBMC4Xbox
+```{"dashboard": true, "id": "XBMCEMUSTATION"}``` XBMC-Emustation
+```{"dashboard": true, "id": "AVALAUNCHX"}``` AvalaunchX
+```{"dashboard": true, "id": "UNLEASHX"}``` UnleashX
 ### Xbox 360
 ```{"xbox360": true, "id": "4D5307E6"}``` Halo 3 
 
@@ -90,9 +95,9 @@ If you're developing a client using this server as a base, making a console-spec
 
 ## Nintendo
 ### Nintendo Entertainment System
-```{"gc": true, "id": "NES-ZL-USA"}``` The Legend of Zelda
+```{"nes": true, "id": "NES-ZL-USA"}``` The Legend of Zelda
 ### Super Nintendo Entertainment System
-```{"gc": true, "id": "SNS-ZL-USA"}``` The Legend of Zelda - A Link to the Past
+```{"snes": true, "id": "SNS-ZL-USA"}``` The Legend of Zelda - A Link to the Past
 ### Gamecube
 ```{"gc": true, "id": "GZLE01"}``` The Legend of Zelda: Wind Waker
 ### Wii
@@ -112,7 +117,7 @@ If you're developing a client using this server as a base, making a console-spec
 
 ## Etc.
 ### Console Dashboard
-```{"dashboard": true, "id": "XBOX_DASH"}``` Xbox Dashboard (can call any platform listed above for dashboard idling mode)
+```{"dashboard": true, "id": "SWITCH"}``` Xbox Dashboard (can call any platform listed above for dashboard idling mode)
 
 ### Music
 ``` {"music": true, "id": "Orbital - Halcyon & On & On"} ``` Orbital - Halcyon & On & On (MusicBrainz)
