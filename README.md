@@ -103,7 +103,7 @@ If you're developing a client using this server as a base, making a console-spec
 
 ```{"xbox360": true, "md5": "9a7870fbb2597d28af2b7ef83f66a6f8"}```  Quake III Arena (homebrew, MD5, recommended as most homebrew doesn't have a valid title ID)
 #### Dashboards
-```{"dashboard": true, "id": "FFFE07D1"}``` 360 Dashboard 
+```{"dashboard": true, "id": "X360DASH"}``` 360 Dashboard 
 
 ```{"dashboard": true, "id": "AURORA"}``` Aurora 
 
