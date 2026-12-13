@@ -1,0 +1,5 @@
+websockets
+discord-rich-presence
+requests
+beautifulsoup4
+pillow
